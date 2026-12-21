@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>RIEX Institute of Technology</title>
 
 <style>
@@ -12,7 +11,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
 }
 
 body {
@@ -25,15 +23,12 @@ body {
 header {
     background: #102b50;
     color: white;
-    padding: 18px 7%;
+    padding: 18px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 .logo {
@@ -50,35 +45,41 @@ header {
     width: 43px;
     height: 43px;
     border-radius: 50%;
-    display: inline-flex;
+    display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 24px;
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 10px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-size: 14px;
+    padding: 8px;
+    font-size: 13px;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: #f3bd50;
+    text-decoration: underline;
+}
+
+.page {
+    padding: 65px 7%;
+    min-height: 65vh;
+    text-align: center;
 }
 
 .hero {
-    min-height: 450px;
     padding: 110px 20px;
-    text-align: center;
     color: white;
     background:
-    linear-gradient(rgba(8,30,57,.78), rgba(8,30,57,.78)),
+    linear-gradient(rgba(8,30,57,.78),rgba(8,30,57,.78)),
     url("https://images.unsplash.com/photo-1562774053-701939374585?w=1400")
     center/cover;
 }
@@ -89,39 +90,28 @@ nav a:hover {
 }
 
 .hero p {
-    font-size: 18px;
-    margin-bottom: 15px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #163d70;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    color: white;
 }
 
 .btn {
     display: inline-block;
-    margin-top: 20px;
-    padding: 13px 27px;
     background: #f3bd50;
     color: #102b50;
-    text-decoration: none;
+    padding: 13px 25px;
     border-radius: 6px;
+    text-decoration: none;
+    margin-top: 20px;
     font-weight: bold;
-}
-
-.btn:hover {
-    background: white;
-}
-
-.section {
-    padding: 65px 7%;
-    text-align: center;
-}
-
-.section h2 {
-    color: #163d70;
-    margin-bottom: 12px;
-    font-size: 30px;
-}
-
-.section-intro {
-    max-width: 750px;
-    margin: 0 auto 25px;
 }
 
 .cards {
@@ -134,36 +124,36 @@ nav a:hover {
 
 .card {
     background: white;
-    padding: 27px 22px;
     width: 250px;
+    padding: 28px 20px;
     border-radius: 12px;
     box-shadow: 0 3px 14px #dce3ed;
-    transition: transform .2s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
 }
 
 .card h3 {
     color: #245c96;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: .2s;
 }
 
 .campus-img {
     width: 90%;
-    max-width: 950px;
+    max-width: 900px;
     height: 350px;
     object-fit: cover;
-    border-radius: 14px;
+    border-radius: 12px;
     margin-top: 25px;
 }
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
     gap: 18px;
-    margin-top: 30px;
+    margin-top: 25px;
 }
 
 .gallery img {
@@ -173,67 +163,52 @@ nav a:hover {
     border-radius: 12px;
 }
 
-.form-box {
-    max-width: 750px;
+.form-box,
+.login-box {
+    max-width: 700px;
     margin: 25px auto;
+    padding: 25px;
     background: white;
-    padding: 20px;
     border-radius: 12px;
     box-shadow: 0 3px 14px #dce3ed;
 }
 
 .form-box iframe {
     width: 100%;
-    min-height: 650px;
+    min-height: 700px;
     border: none;
 }
 
-.login-box {
-    max-width: 420px;
-    margin: 25px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 3px 14px #dce3ed;
-}
-
-input, select {
+input {
     width: 100%;
     padding: 13px;
     margin: 10px 0;
     border: 1px solid #ccd5e0;
     border-radius: 6px;
-    font-size: 15px;
 }
 
 button {
     background: #123b70;
     color: white;
-    padding: 13px 30px;
     border: none;
+    padding: 13px 30px;
     border-radius: 6px;
     cursor: pointer;
-    font-size: 15px;
 }
 
-button:hover {
-    background: #245c96;
-}
-
-.contact-info {
-    max-width: 600px;
-    margin: 25px auto;
+.contact-box {
     background: white;
-    border-radius: 12px;
+    max-width: 550px;
     padding: 30px;
-    box-shadow: 0 3px 14px #dce3ed;
+    margin: 25px auto;
+    border-radius: 12px;
 }
 
 footer {
     background: #102b50;
     color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 30px;
 }
 
 footer a {
@@ -241,7 +216,7 @@ footer a {
     text-decoration: none;
 }
 
-@media(max-width:650px) {
+@media(max-width:700px) {
     header {
         justify-content: center;
     }
@@ -254,20 +229,14 @@ footer a {
         font-size: 30px;
     }
 
-    .section {
+    .page {
         padding: 45px 5%;
-    }
-
-    .campus-img {
-        height: 230px;
     }
 }
 </style>
 </head>
 
 <body>
-
-<!-- HEADER -->
 
 <header>
 
@@ -277,326 +246,318 @@ footer a {
     </div>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#departments">Departments</a>
-        <a href="#campus">Campus</a>
-        <a href="#facilities">Facilities</a>
-        <a href="#faculty">Faculty</a>
-        <a href="#events">Events</a>
-        <a href="#admission">Admissions</a>
-        <a href="#login">Student Login</a>
-        <a href="#contact">Contact</a>
+        <a href="?page=home" data-page="home">Home</a>
+        <a href="?page=about" data-page="about">About</a>
+        <a href="?page=departments" data-page="departments">Departments</a>
+        <a href="?page=campus" data-page="campus">Campus</a>
+        <a href="?page=facilities" data-page="facilities">Facilities</a>
+        <a href="?page=faculty" data-page="faculty">Faculty</a>
+        <a href="?page=events" data-page="events">Events</a>
+        <a href="?page=gallery" data-page="gallery">Gallery</a>
+        <a href="?page=admission" data-page="admission">Admissions</a>
+        <a href="?page=login" data-page="login">Student Login</a>
+        <a href="?page=contact" data-page="contact">Contact</a>
     </nav>
 
 </header>
 
-<!-- HOME -->
+<main id="app"></main>
 
-<section class="hero" id="home">
-
-    <h1>Welcome to RIEX</h1>
-
-    <p>RIEX Institute of Technology</p>
-
+<footer>
+    <h2 style="color:white">RIEX</h2>
     <p>Innovate • Learn • Lead</p>
+    <p>© 2026 RIEX Institute of Technology</p>
+    <p>Fictional College Website Project</p>
+    <a href="?page=home">Back to Home ↑</a>
+</footer>
 
+<script>
+
+// GOOGLE FORM EMBED URL
+// "://httpsimages.unsplash.com/photo-1562774053-701939374585?w=1200"
+      
+
+const admissionEmbedUrl =
+"://httpsimages.unsplash.com/photo-1562774053-701939374585?w=1200"
+      ;
+
+
+// ALL WEBSITE PAGES
+
+const pages = {
+
+home: `
+<section class="hero">
+    <h1>Welcome to RIEX</h1>
+    <h2>Institute of Technology</h2>
+    <p>Innovate • Learn • Lead</p>
     <p>Discover Knowledge. Create Your Future.</p>
-
-    <a href="#about" class="btn">Explore Our College</a>
-
+    <a href="?page=about" class="btn">Explore RIEX</a>
 </section>
 
-<!-- ABOUT -->
-
-<section class="section" id="about">
-
-    <h2>About RIEX</h2>
-
-    <p class="section-intro">
-        RIEX Institute of Technology is a fictional
-        educational institution created as a web
-        development project.
-
-        Our vision is to promote innovation,
-        creativity, technology and lifelong learning.
+<section class="page">
+    <h2>Welcome to Our College</h2>
+    <p>
+        Building Knowledge, Skills and Innovation
+        for Tomorrow's World.
     </p>
-
-</section>
-
-<!-- DEPARTMENTS -->
-
-<section class="section" id="departments">
-
-    <h2>Our Departments</h2>
-
-    <p class="section-intro">
-        Explore our academic departments.
-    </p>
-
     <div class="cards">
+        <div class="card">
+            <h3>Academic Excellence</h3>
+            <p>Explore quality learning.</p>
+        </div>
+        <div class="card">
+            <h3>Modern Technology</h3>
+            <p>Discover new technologies.</p>
+        </div>
+        <div class="card">
+            <h3>Student Growth</h3>
+            <p>Develop your skills and ideas.</p>
+        </div>
+    </div>
+</section>
+`,
 
+about: `
+<section class="page">
+    <h2>About RIEX</h2>
+    <p>
+        RIEX Institute of Technology is a fictional
+        institution created as a web development project.
+    </p>
+    <br>
+    <h3>Our Vision</h3>
+    <p>To encourage innovation, creativity and learning.</p>
+    <br>
+    <h3>Our Mission</h3>
+    <p>To inspire students to explore knowledge and technology.</p>
+</section>
+`,
+
+departments: `
+<section class="page">
+    <h2>Our Departments</h2>
+    <div class="cards">
         <div class="card">
             <h3>Computer Science</h3>
-            <p>Software Development and Programming.</p>
+            <p>Programming and Software Development.</p>
         </div>
-
         <div class="card">
             <h3>AI & Data Science</h3>
-            <p>Artificial Intelligence and Data Analytics.</p>
+            <p>Artificial Intelligence and Analytics.</p>
         </div>
-
         <div class="card">
             <h3>Electronics</h3>
             <p>Electronics and Modern Technology.</p>
         </div>
-
         <div class="card">
             <h3>Information Technology</h3>
             <p>Networking and Information Systems.</p>
         </div>
-
     </div>
-
 </section>
+`,
 
-<!-- CAMPUS -->
-
-<section class="section" id="campus">
-
+campus: `
+<section class="page">
     <h2>Our Campus</h2>
-
-    <p>Explore the learning environment at RIEX.</p>
-
-    <img
-    class="campus-img"
+    <p>Explore the beautiful learning environment of RIEX.</p>
+    <img class="campus-img"
     src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
     alt="RIEX campus">
-
 </section>
+`,
 
-<!-- FACILITIES -->
-
-<section class="section" id="facilities">
-
+facilities: `
+<section class="page">
     <h2>Our Facilities</h2>
-
     <div class="cards">
-
         <div class="card">
             <h3>Library</h3>
-            <p>Learning resources and study spaces.</p>
+            <p>Study resources and learning spaces.</p>
         </div>
-
         <div class="card">
             <h3>Computer Labs</h3>
-            <p>Technology and practical learning.</p>
+            <p>Modern computing facilities.</p>
         </div>
-
         <div class="card">
             <h3>Sports</h3>
             <p>Sports and student activities.</p>
         </div>
-
         <div class="card">
             <h3>Auditorium</h3>
-            <p>Events, seminars and celebrations.</p>
+            <p>Events and celebrations.</p>
         </div>
-
     </div>
-
 </section>
+`,
 
-<!-- FACULTY -->
-
-<section class="section" id="faculty">
-
+faculty: `
+<section class="page">
     <h2>Our Faculty</h2>
-
     <p>Meet our academic team.</p>
-
     <div class="cards">
-
         <div class="card">
             <h3>Dr. Arun Kumar</h3>
             <p>Computer Science</p>
             <p>Professor</p>
         </div>
-
         <div class="card">
             <h3>Ms. Priya Sharma</h3>
             <p>AI & Data Science</p>
             <p>Assistant Professor</p>
         </div>
-
         <div class="card">
             <h3>Dr. Ravi Kumar</h3>
             <p>Electronics</p>
             <p>Associate Professor</p>
         </div>
-
     </div>
-
+    <p style="margin-top:25px">
+        These are fictional faculty profiles for the demo project.
+    </p>
 </section>
+`,
 
-<!-- EVENTS -->
-
-<section class="section" id="events">
-
+events: `
+<section class="page">
     <h2>Events & Activities</h2>
-
-    <p>Some sample events at RIEX.</p>
-
     <div class="cards">
-
         <div class="card">
             <h3>Tech Fest</h3>
-            <p>Technology exhibitions and coding events.</p>
+            <p>Technology exhibitions and coding activities.</p>
         </div>
-
         <div class="card">
             <h3>Annual Day</h3>
-            <p>Celebrating student achievements and talent.</p>
+            <p>Celebrating student talent and achievement.</p>
         </div>
-
         <div class="card">
-            <h3>Workshop</h3>
-            <p>Learning new skills through workshops.</p>
+            <h3>Workshops</h3>
+            <p>Practical learning and skill development.</p>
         </div>
-
     </div>
-
 </section>
+`,
 
-<!-- GALLERY -->
-
-<section class="section" id="gallery">
-
+gallery: `
+<section class="page">
     <h2>Photo Gallery</h2>
-
-    <p>Explore our campus gallery.</p>
-
+    <p>Explore the RIEX campus gallery.</p>
     <div class="gallery">
-
-        <img
-        src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=700"
-        alt="Library">
-
-        <img
-        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700"
-        alt="Students on campus">
-
-        <img
-        src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=700"
-        alt="Student activities">
-
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=700" alt="Library">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700" alt="Campus">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=700" alt="Students">
     </div>
-
 </section>
+`,
 
-<!-- ADMISSION -->
-
-<section class="section" id="admission">
-
+admission: `
+<section class="page">
     <h2>Student Admission</h2>
-
     <p>Start Your Journey With RIEX!</p>
-
     <div class="form-box">
-
-        <iframe
-        src="://httpsimages.unsplash.com/photo-1562774053-701939374585?w=1200"
-        title="RIEX Demo Admission Form">
-        </iframe>
-
+        ${
+          admissionEmbedUrl.startsWith("https://docs.google.com/forms/")
+          ? `<iframe src="${admissionEmbedUrl}" title="RIEX Admission Form"></iframe>`
+          : `<p>Please add your Google Forms Embed URL in the code.</p>`
+        }
     </div>
-
 </section>
+`,
 
-<!-- STUDENT LOGIN -->
-
-<section class="section" id="login">
-
+login: `
+<section class="page">
     <h2>Student Portal</h2>
-
     <p>Welcome Back to RIEX!</p>
 
     <div class="login-box">
-
         <h3>Student Login</h3>
 
-        <form onsubmit="
-        event.preventDefault();
-        alert('Demo only! Real student authentication is not connected.');
-        ">
+        <form id="demoLoginForm">
+            <input type="text"
+            placeholder="Enter Student ID" required>
 
-            <input
-            type="text"
-            placeholder="Enter Student ID"
-            required>
+            <input type="password"
+            placeholder="Enter Demo Access Code" required>
 
-            <input
-            type="password"
-            placeholder="Demo Access Code"
-            required>
-
-            <button type="submit">
-                Login
-            </button>
-
+            <button type="submit">Login</button>
         </form>
 
-        <p style="margin-top:15px;">
-            Demo Student Portal
+        <p style="margin-top:20px">
+            Demo login only. Real authentication is not connected.
         </p>
-
     </div>
-
 </section>
+`,
 
-<!-- CONTACT -->
-
-<section class="section" id="contact">
-
+contact: `
+<section class="page">
     <h2>Contact Us</h2>
-
     <p>We would love to hear from you.</p>
-
-    <div class="contact-info">
-
-        <p><strong>College:</strong>
-        RIEX Institute of Technology</p>
-
-        <p><strong>Email:</strong>
-        info@riex.example</p>
-
-        <p><strong>Location:</strong>
-        Tamil Nadu, India</p>
-
-        <p><strong>Project:</strong>
-        Fictional College Website</p>
-
+    <div class="contact-box">
+        <p><b>College:</b> RIEX Institute of Technology</p>
+        <p><b>Email:</b> info@riex.example</p>
+        <p><b>Location:</b> Tamil Nadu, India</p>
+        <p><b>Project:</b> Fictional College Website</p>
     </div>
-
 </section>
+`
 
-<!-- FOOTER -->
+};
 
-<footer>
 
-    <h2>RIEX</h2>
+// DISPLAY THE SELECTED PAGE
 
-    <p>Innovate • Learn • Lead</p>
+const currentPage =
+new URLSearchParams(window.location.search).get("page") || "home";
 
-    <p>© 2026 RIEX Institute of Technology</p>
+const pageTitles = {
+    home: "Home",
+    about: "About",
+    departments: "Departments",
+    campus: "Campus",
+    facilities: "Facilities",
+    faculty: "Faculty",
+    events: "Events",
+    gallery: "Gallery",
+    admission: "Admissions",
+    login: "Student Login",
+    contact: "Contact"
+};
 
-    <p>Fictional Educational Website Project</p>
+const selectedPage = pages[currentPage] ? currentPage : "home";
 
-    <p style="margin-top:10px;">
-        <a href="#home">Back to Top ↑</a>
-    </p>
+document.title =
+pageTitles[selectedPage] + " | RIEX Institute of Technology";
 
-</footer>
+document.getElementById("app").innerHTML =
+pages[selectedPage];
+
+
+// HIGHLIGHT ACTIVE MENU
+
+document.querySelectorAll("nav a").forEach(link => {
+    if (link.dataset.page === selectedPage) {
+        link.classList.add("active");
+    }
+});
+
+
+// DEMO LOGIN BUTTON
+
+const loginForm = document.getElementById("demoLoginForm");
+
+if (loginForm) {
+    loginForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+        alert(
+            "Demo login successful button test! " +
+            "Real student authentication is not connected."
+        );
+    });
+}
+
+</script>
 
 </body>
 </html>
