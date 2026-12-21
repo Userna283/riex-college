@@ -110,13 +110,34 @@ footer {
         font-size: 30px;
     }
 }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo-mark {
+    background: #f3bd50;
+    color: #102b50;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 </style>
 </head>
 
 <body>
 
 <header>
-    <div class="logo">RIEX 🎓</div>
+    <div class="logo">
+    <span class="logo-mark">R</span>
+    RIEX
+</div>
 
     <nav>
         <a href="#home">Home</a>
@@ -125,7 +146,16 @@ footer {
         <a href="#contact">Contact</a>
     </nav>
 </header>
+<section class="section">
+    <h2>Our Campus</h2>
 
+    <img
+      src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
+      alt="College Campus"
+      style="width:90%; max-width:900px;
+      height:350px; object-fit:cover;
+      border-radius:15px;">
+</section>
 <section class="hero" id="home">
     <h1>Welcome to RIEX</h1>
     <p>RIEX Institute of Technology</p>
