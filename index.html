@@ -175,6 +175,7 @@ footer {
 
 <section class="section" id="departments">
    <a href="#admission">Admissions</a>
+<a href="#login">Student Login</a>
  <h2>Our Departments</h2>
     <div class="cards">
         <div class="card">
@@ -231,6 +232,48 @@ footer {
 
 </div>
 
+</section>
+
+<section class="section" id="login">
+
+    <h2>Student Portal</h2>
+    <p>Welcome Back to RIEX!</p>
+
+    <form
+    onsubmit="event.preventDefault(); alert('Demo login button works! Real authentication is not connected yet.');"
+    style="max-width:400px; margin:25px auto;
+    background:white; padding:30px;
+    border-radius:12px; box-shadow:0 3px 12px #ccc;">
+
+        <h3 style="color:#123b70; margin-bottom:20px;">
+            Student Login
+        </h3>
+
+        <input
+        type="text"
+        placeholder="Enter Student ID"
+        required
+        style="width:90%; padding:13px; margin:10px;">
+
+        <input
+        type="password"
+        placeholder="Demo Access Code"
+        required
+        style="width:90%; padding:13px; margin:10px;">
+
+        <button
+        type="submit"
+        style="background:#123b70; color:white;
+        padding:13px 35px; border:0;
+        border-radius:5px; cursor:pointer;">
+            Login
+        </button>
+
+        <p style="margin-top:20px;">
+            <a href="#contact">Need Help?</a>
+        </p>
+
+    </form>
 </section>
 
 <section class="section" id="contact">
