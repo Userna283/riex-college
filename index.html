@@ -449,15 +449,15 @@ gallery: `
         <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=700" alt="Students">
     </div>
 </section>
-`,
+,
 
-admission: `
+admission: 
 <section class="page">
     <h2>Student Admission</h2>
     <p>Start Your Journey With RIEX!</p>
     <div class="form-box">
         ${
-          admissionEmbedUrl.startsWith("https://docs.google.com/forms/")
+          const admissionEmbedUrl = ("https://docs.google.com/forms/");
           ? `<iframe src="${admissionEmbedUrl}" title="RIEX Admission Form"></iframe>`
           : `<p>Please add your Google Forms Embed URL in the code.</p>`
         }
